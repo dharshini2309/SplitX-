@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Product Bill Splitter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🧾 Product-Based Bill Splitter</h1>
+
+    <div class="form-group">
+      <label for="numFriends">Number of Friends:</label>
+      <input type="number" id="numFriends" min="1" placeholder="e.g., 3" />
+      <button onclick="setFriendCount()">Set</button>
+    </div>
+
+    <div id="addItemSection" style="display:none;">
+      <h3>Add Purchased Item</h3>
+      <input type="text" id="product" placeholder="Product name" />
+      <input type="number" id="price" placeholder="Price" />
+      <select id="friendSelect"></select>
+      <button onclick="addItem()">Add Item</button>
+    </div>
+
+    <table id="itemsTable">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Person</th>
+          <th>Remove</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <button class="calculate-btn" onclick="calculateSplit()">Calculate Split</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
